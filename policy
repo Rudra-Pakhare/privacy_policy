@@ -1,35 +1,55 @@
 Privacy Policy
-Effective Date: December 2, 2025
+Effective Date: December 25, 2026
 
-WordArcade (“the App”) is provided by (“we,” “us,” or “our”). This policy describes how we handle your information.
+Word Arcade ("the App") is provided by Rudra Dhaneshwar Pakhare ("we", "us" or "our"). This policy explains what information the App handles, who receives it and what choices you have.
 
-1. Information We Collect
-Account & profile data: None. The App does not require sign-in.
-Device data: None
-Usage data: Gameplay stats (scores, progress, achievements) are stored locally.
-Purchases: When you buy coin packs or remove ads via Google Play / App Store, the store processes payment details. We receive purchase tokens only to deliver content.
-2. How We Use Information
-Provide and improve gameplay features.
-Restore your purchases (e.g., remove ads) after reinstall.
-Detect fraud or misuse.
-Comply with legal obligations.
-3. Data Sharing
-Service providers: Google Mobile Ads, Google Play Billing, Apple In-App Purchases, Firebase Crashlytics (if enabled) receive the minimum necessary info to deliver ads, purchases, and diagnostics.
-Legal: We may disclose information if required by law or to protect our rights.
-We do not sell personal information.
-4. Advertising & Analytics
-Interstitial may be shown unless you purchase “Remove Ads.”
-Ads providers may collect device identifiers, rough location, and usage patterns to deliver targeted ads subject to their own policies.
-5. Data Retention
-Local gameplay data remains only on your device until you uninstall or clear app storage.
-Purchase tokens and crash logs are retained as long as necessary for support, typically up to 24 months.
-6. Children’s Privacy
-The App is not directed to children under 13. If you believe we have collected data from a child, contact us for deletion.
+1. Information the App Handles
+Account and profile data: None. The App has no accounts and does not ask you to sign in.
+
+Game data: Your coins, scores, progress, saved games and settings are stored on your device. We do not receive them. If backup is turned on for your device, your device may include this data in your own backup.
+
+Data collected for ads: The App shows ads using Google Mobile Ads (AdMob). Google's software in the App collects and shares:
+- Approximate location, estimated from your IP address
+- App interactions, such as app launches, taps and video views
+- Diagnostics, such as launch time and hang rate
+- Device or other IDs, such as the advertising ID and app set ID
+
+Purchases: If you buy coins or remove ads, the app store (Google Play or Apple's App Store) handles the payment. We do not receive your card or bank details. The store gives the App a purchase confirmation, which it uses to deliver or restore what you bought. We can see order records in our store account.
+
+2. How Information Is Used
+- To show ads and measure how they perform
+- For analytics about how ads and the App are used
+- To prevent fraud, keep services secure and meet legal obligations
+- To deliver and restore purchases
+
+3. Who Receives Information
+- Google, and the advertising partners it works with, for the ads described above. See how Google uses this information: https://policies.google.com/technologies/partner-sites
+- The app store you use, for purchases, app reviews and app performance reports
+- Authorities, if the law requires it
+
+We do not sell your information for money. We do not run our own server, and the App does not send your information to one.
+
+4. Ads and Your Choices
+The App shows full-screen ads between games. It also offers optional rewarded ads, which you can choose to watch in return for something in the game.
+- Remove Ads: this purchase removes the ads between games. Rewarded ads that you choose to watch may still be available.
+- Consent: where the law requires it, such as in the European Economic Area, the UK and Switzerland, the App asks for your ad choices. You can change them later in Settings, under "Ad privacy choices".
+- Advertising ID: you can reset or delete it in your Android device's settings, under Privacy and Ads.
+
+5. How Long Information Is Kept
+Game data stays on your device until you clear the App's storage or uninstall it. Any copy in your device backup follows your backup settings. Google and the app stores keep the information they receive under their own policies: https://policies.google.com/privacy
+
+6. Children's Privacy
+The App is not directed to children under 13. If you believe a child has given us personal information, contact us and we will help.
+
 7. Security
-We use industry-standard safeguards and rely on secure platform services (Google / Apple) for payments and ads. No method is 100% secure.
+Data collected by Google's ads software is encrypted while it is being sent. No method of sending or storing data is completely secure.
+
 8. Your Rights
-Depending on your jurisdiction, you may have rights to access, delete, or restrict use of your data. Contact us to exercise these rights.
+Depending on where you live, you may have the right to access, correct, delete or restrict the use of your information, or to object to its use. Contact us to make a request. We do not hold game data or ad data ourselves, so for information held by Google we may direct you to Google's own tools.
 
 9. Contact
+Rudra Dhaneshwar Pakhare
+Email: wordarcade3@gmail.com
+
 10. Updates
-We may update this policy from time to time. Changes take effect when posted inside the App or on our website.
+We may update this policy from time to time. The latest version is always on this page, with its effective date at the top.
